@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>CS Aries jersey print files</title>
+<meta name="claude:search" content="Print files for seven CS Aries sports jerseys. Pick a jersey, turn it in 3D, then download its front, back, sleeve and logo artwork, or click a player to get a back with that name and number. Large 3D shirt beside a list of downloads. Also called a kit handover page or print pack.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@700&display=swap">
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton.woff2)}@font-face{font-family:"Squada One";src:url(fonts/squadaone.woff2)}
+:root{color-scheme:light dark;--bg:#fff;--ink:#141517;--soft:#565b62;--line:#d9dbde;--act:#141517;--actink:#fff;--x1:#f4f4f2;--x2:#ececea;--x3:#a33a00;}
+@media(prefers-color-scheme:dark){:root{--bg:#141517;--ink:#f3f3f1;--soft:#a9adb3;--line:#393c40;--act:#f3f3f1;--actink:#141517;--x1:#1f2124;--x2:#2a2c30;--x3:#ffb184;}}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#141517;--soft:#565b62;--line:#d9dbde;--act:#141517;--actink:#fff;--x1:#f4f4f2;--x2:#ececea;--x3:#a33a00;}:root[data-theme=dark]{color-scheme:dark;--bg:#141517;--ink:#f3f3f1;--soft:#a9adb3;--line:#393c40;--act:#f3f3f1;--actink:#141517;--x1:#1f2124;--x2:#2a2c30;--x3:#ffb184;}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;line-height:1.05;margin:0}
+p{margin:0}small{font-size:14px;color:var(--soft)}
+a{color:inherit}:focus-visible{outline:3px solid #2f7bff;outline-offset:2px}
+button,.btn{font:600 16px/1.2 Barlow,sans-serif;color:inherit;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover,.btn:hover{border-color:var(--ink)}
+.main{background:var(--act);color:var(--actink);border-color:var(--act)}
+#tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line)}
+#tabs a{flex:1 0 116px;padding:8px 6px 10px;text-align:center;text-decoration:none;font-weight:600;font-size:15px;line-height:1.2;border-bottom:4px solid transparent}
+#tabs a[aria-current]{border-color:var(--ink)}#tabs a:hover{background:var(--x1)}
+#tabs img{display:block;width:84px;height:79px;object-fit:contain;margin:0 auto 4px;background:#fff;border-radius:6px}
+#top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr)}
+#stage{position:relative;height:max(560px,calc(100vh - 130px));overflow:hidden;color:#141517}
+#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#stage h1{position:absolute;left:24px;top:20px;font-size:clamp(28px,2.8vw,38px);pointer-events:none}
+#msg{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;pointer-events:none}
+#views{position:absolute;inset:auto 8px 16px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+#views button{background:#fff;color:#141517;border-color:#0002}#views [aria-pressed=true]{background:#141517;color:#fff}
+#files{padding:24px;display:grid;gap:14px;align-content:start}
+#files h2,#more h2{font-size:28px}
+#list{display:grid;gap:0;list-style:none;margin:0;padding:0}
+#list li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+#list button.th{padding:0;width:64px;height:64px;min-height:0;overflow:hidden;background:var(--x2)}
+.th img{width:100%;height:100%;object-fit:contain}
+#list b{display:block;font-weight:600;line-height:1.25}
+#note{position:fixed;z-index:5;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);padding:12px 18px;border-radius:10px;background:var(--act);color:var(--actink);font-weight:600;overflow-wrap:anywhere;box-shadow:0 4px 20px #0005}#note:empty{display:none}#go[hidden]{display:none}
+#more{border-top:1px solid var(--line);padding:32px 24px 48px;max-width:1288px;margin:auto;display:grid;gap:14px}
+#team{border-top:1px solid var(--line);padding:32px 24px;max-width:1288px;margin:auto;display:grid;gap:14px}#team[hidden]{display:none}
+.bar{margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}.bar p{margin-right:auto;color:var(--soft)}
+#players{display:grid;gap:28px}#players h3{font:700 23px/1.1 "Barlow Condensed",sans-serif;margin:0}#players ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:10px}
+#players .pl{border:1px solid var(--line);border-radius:8px;color:inherit;text-decoration:none;align-items:center;height:100%;min-height:58px;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;padding:10px 14px}
+#players b{font:700 30px/1 "Barlow Condensed",sans-serif;text-align:center}#players small{display:block;color:var(--x3)}#players a.pl:hover,#players a.pl:active{border-color:var(--ink)}#players .wait{border-style:dashed}#players span{overflow-wrap:anywhere}#players i{font-style:normal;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:4px 9px}
+#logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+#logos a{display:grid;gap:8px;padding:12px;border-radius:8px;background:#26282b;color:#fff;text-decoration:none;font-size:14px;font-weight:600;align-content:space-between}#logos img{width:100%;height:64px;object-fit:contain}
+dialog{border:0;border-radius:12px;padding:16px;width:min(1000px,96vw);max-height:94vh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000b}
+#dh{display:flex;gap:10px;align-items:center;margin-bottom:12px}#dh p{flex:1;font-weight:600}
+#big{display:block;max-width:100%;max-height:78vh;margin:auto;-webkit-touch-callout:default}
+html{-webkit-text-size-adjust:100%}a,button{-webkit-tap-highlight-color:#0002;touch-action:manipulation}
+@media(max-width:860px){#team{padding:24px 16px}#list li{grid-template-columns:52px minmax(0,1fr) auto;gap:12px}#list button.th{width:52px;height:52px}#top{display:block}#stage{height:58vh;height:58svh;min-height:340px;max-height:620px}#files{padding:20px 16px}#more{padding:24px 16px 40px}#tabs a{flex-basis:98px;font-size:14px}#tabs img{width:68px;height:64px}#views button{padding:8px 10px;font-size:14px}#stage h1{left:16px;top:14px}}
+</style></head><body>
+<nav id="tabs" aria-label="Jerseys"></nav>
+<main><div id="top">
+<section id="stage"><canvas id="gl" aria-label="3D jersey, drag sideways to turn it"></canvas><div id="msg">Loading the 3D jersey</div><h1 id="name"></h1>
+<div id="views"><button data-v="0">Front</button><button data-v="180">Back</button><button data-v="68">Left</button><button data-v="-68">Right</button><button id="spin" aria-pressed="false">Spin</button></div></section>
+<section id="files"><h2>Download print files</h2><button id="all" class="main">Download everything for this jersey</button><button id="go" hidden>Go to players</button><ul id="list"></ul></section></div>
+<section id="team" hidden><h2>Players</h2><p>Click a name to download that player’s printed back.</p><div id="players"></div></section>
+<section id="more"><h2>Logos</h2><div id="logos"></div></section></main>
+<p id="note" role="status"></p>
+<dialog id="dlg"><div id="dh"><p id="dt"></p><button id="dc">Close</button></div><img id="big" alt=""></dialog>
+<script src="players.js"></script>
+<script src="three.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),T=window.THREE;
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const ss=(a,b,v)=>{const t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)};
+const KITS=[{"id":"volleyball","name":"Volleyball","pat":"brush","neck":"round","long":0,"noNeck":0,"c1":"#0e0e10","c2":"#4b4a4b","c3":"#e9dfd0","col":"#0e0e10","files":[["front",62,74],["back",62,74],["back-blank",62,74],["left-sleeve",52,32],["right-sleeve",52,32]],"items":[{"n":"CS Aries logo","img":"r-aries","p":"front","w":6.5,"h":9.6},{"n":"Sponsor phenomi.co","img":"r-phenomi","p":"front","w":28.5,"h":6.4},{"n":"Sponsor phenomi.co, back neck","img":"r-phenomi","p":"back","w":12,"h":2.7},{"n":"Player name","t":"PLAYER","p":"back","w":23,"h":7.4,"font":"Anton"},{"n":"Player number","t":"10","p":"back","w":20,"h":21.2,"font":"Anton"},{"n":"University name","t":"CUSAT","p":"back","w":10,"h":3.8,"font":"Anton"},{"n":"Vajra logo","img":"r-vajra","p":"right","w":19.4,"h":4.4}]},{"id":"football","name":"Football","pat":"panels","neck":"round","long":0,"noNeck":1,"c1":"#0e0e10","c2":"#f1f1f1","c3":"#ffffff","col":"#0e0e10","files":[["front",62,74],["back",62,74],["back-blank",62,74],["left-sleeve",52,32],["right-sleeve",52,32]],"items":[{"n":"Hogwarts shield","img":"r-hogshield","p":"front","w":7.5,"h":8.7},{"n":"Sponsor Hogwarts Fitness","img":"r-hogword","p":"front","w":26,"h":11.3},{"n":"CS Aries logo","img":"r-aries","p":"front","w":6.5,"h":9.6},{"n":"Sponsor Hogwarts Fitness, back neck","img":"r-hogword","p":"back","w":10.5,"h":4.6},{"n":"Player name","t":"PLAYER","p":"back","w":23,"h":7.4,"font":"Anton"},{"n":"Player number","t":"10","p":"back","w":20,"h":21.2,"font":"Anton"},{"n":"University name","t":"CUSAT","p":"back","w":10,"h":3.8,"font":"Anton"},{"n":"Vajra logo","img":"r-vajra","p":"right","w":19.4,"h":4.4}]},{"id":"football-goalie","name":"Football Goalie","pat":"panels","neck":"round","long":1,"noNeck":1,"c1":"#004225","c2":"#f1f1f1","c3":"#ffffff","col":"#004225","files":[["front",62,74],["back",62,74],["back-blank",62,74],["left-sleeve",52,67],["right-sleeve",52,67]],"items":[{"n":"Hogwarts shield","img":"r-hogshield","p":"front","w":7.5,"h":8.7},{"n":"Sponsor Hogwarts Fitness","img":"r-hogword","p":"front","w":26,"h":11.3},{"n":"CS Aries logo","img":"r-aries","p":"front","w":6.5,"h":9.6},{"n":"Sponsor Hogwarts Fitness, back neck","img":"r-hogword","p":"back","w":10.5,"h":4.6},{"n":"Player name","t":"PLAYER","p":"back","w":23,"h":7.4,"font":"Anton"},{"n":"Player number","t":"10","p":"back","w":20,"h":21.2,"font":"Anton"},{"n":"University name","t":"CUSAT","p":"back","w":10,"h":3.8,"font":"Anton"},{"n":"Vajra logo","img":"r-vajra","p":"right","w":19.4,"h":4.4}]},{"id":"cricket","name":"Cricket","pat":"blades","neck":"polo","long":0,"noNeck":1,"c1":"#0e0e10","c2":"#4a25c8","c3":"#ffffff","col":"#0e0e10","files":[["front",62,74],["back",62,74],["back-blank",62,74],["left-sleeve",52,32],["right-sleeve",52,32]],"items":[{"n":"Hip Hopz logo","img":"r-hhemblem","p":"front","w":6.3,"h":9.3},{"n":"Sponsor Hip Hopz","img":"r-hhtext","p":"front","w":27,"h":6.1},{"n":"CS Aries logo","img":"r-aries","p":"front","w":6.5,"h":9.6},{"n":"Sponsor Hip Hopz, back neck","img":"r-hhtext","p":"back","w":12,"h":2.7},{"n":"Player name","t":"PLAYER","p":"back","w":23,"h":7.4,"font":"Anton"},{"n":"Player number","t":"10","p":"back","w":20,"h":21.2,"font":"Anton"},{"n":"University name","t":"CUSAT","p":"back","w":10,"h":3.8,"font":"Anton"},{"n":"Vajra logo","img":"r-vajra","p":"right","w":19.4,"h":4.4}]},{"id":"basketball","name":"Basketball","pat":"flank","neck":"tank","long":0,"noNeck":1,"c1":"#0e0e10","c2":"#5527b3","c3":"#ffffff","col":"#0e0e10","files":[["front",62,74],["back",62,74],["back-blank",62,74]],"items":[{"n":"Hip Hopz logo","img":"r-hhemblem","p":"front","w":6.3,"h":9.3},{"n":"Sponsor Hip Hopz","img":"r-hhtext","p":"front","w":27,"h":6.1},{"n":"CS Aries logo","img":"r-aries","p":"front","w":6.5,"h":9.6},{"n":"Sponsor Hip Hopz, lower back","img":"r-hhtext","p":"back","w":12,"h":2.7},{"n":"Vajra logo, back neck","img":"r-vajra","p":"back","w":11.1,"h":2.5},{"n":"Player name","t":"PLAYER","p":"back","w":23,"h":7.4,"font":"Anton"},{"n":"Player number","t":"10","p":"back","w":20,"h":21.2,"font":"Anton"},{"n":"University name","t":"CUSAT","p":"back","w":10,"h":3.8,"font":"Anton"}]},{"id":"indoor-collar","name":"Indoor, collar","pat":"shards","neck":"polo","long":0,"noNeck":1,"c1":"#141415","c2":"#59585a","c3":"#ecc48d","col":"#050505","files":[["front",62,74],["back",62,74],["back-blank",62,74],["left-sleeve",52,32],["right-sleeve",52,32]],"items":[{"n":"CS Aries logo","img":"r-ariesgold","p":"front","w":7,"h":10.3},{"n":"Sponsor CARE n CURE","img":"r-carencure","p":"front","w":28,"h":6.5},{"n":"Sponsor CARE n CURE, back neck","img":"r-carencure","p":"back","w":13,"h":3},{"n":"Player name","t":"PLAYER","p":"back","w":21,"h":5.4,"font":"Squada One"},{"n":"Player number","t":"10","p":"back","w":20,"h":18.7,"font":"Squada One"},{"n":"University name","t":"CUSAT","p":"back","w":12,"h":3.6,"font":"Squada One"},{"n":"Vajra logo","img":"r-vajra","p":"right","w":19.4,"h":4.4}]},{"id":"indoor-no-collar","name":"Indoor, no collar","pat":"shards","neck":"round","long":0,"noNeck":1,"c1":"#141415","c2":"#59585a","c3":"#ecc48d","col":"#050505","files":[["front",62,74],["back",62,74],["back-blank",62,74],["left-sleeve",52,32],["right-sleeve",52,32]],"items":[{"n":"CS Aries logo","img":"r-ariesgold","p":"front","w":7,"h":10.3},{"n":"Sponsor CARE n CURE","img":"r-carencure","p":"front","w":28,"h":6.5},{"n":"Sponsor CARE n CURE, back neck","img":"r-carencure","p":"back","w":13,"h":3},{"n":"Player name","t":"PLAYER","p":"back","w":21,"h":5.4,"font":"Squada One"},{"n":"Player number","t":"10","p":"back","w":20,"h":18.7,"font":"Squada One"},{"n":"University name","t":"CUSAT","p":"back","w":12,"h":3.6,"font":"Squada One"},{"n":"Vajra logo","img":"r-vajra","p":"right","w":19.4,"h":4.4}]}];
+const LOGO={'r-aries':['CS Aries','cs-aries-white.png'],'r-ariesgold':['CS Aries, gold','cs-aries-gold.png'],'r-vajra':['Vajra','vajra.png'],'r-phenomi':['phenomi.co','phenomi.png'],'r-hogshield':['Hogwarts shield','hogwarts-shield.png'],'r-hogword':['Hogwarts Fitness','hogwarts-fitness.png'],'r-hhemblem':['Hip Hopz emblem','hiphopz-emblem.png'],'r-hhtext':['Hip Hopz','hiphopz-text.png'],'r-carencure':['CARE n CURE','care-n-cure.svg']};
+const LABEL={front:'Front',back:'Back, sample name and number','back-blank':'Back, no name or number','left-sleeve':'Left sleeve','right-sleeve':'Right sleeve'};
+const STAGE={volleyball:'#e6ded2',football:'#d8d8d6','football-goalie':'#cddfd2',cricket:'#d9d3f0',basketball:'#dccff0','indoor-collar':'#f0dcb8','indoor-no-collar':'#f0dcb8'};
+/* ---------- Shirt shape. All lengths are centimetres; y is height above the hem. ---------- */
+let SL=23,LONG=0; // sleeve length; LONG is 1 while working on a full-sleeve shape
+const A=23.8,B=11.9, SN=6.6,SZ=9.6, AX=19.4,AY=57.6, DX=.5,DY=-.866, NX=.866,NY=.5; // body half width/depth, sleeve length/radius, sleeve axis
+const TH=.56, CT=Math.cos(TH),ST=Math.sin(TH), NCY=66, NW=8.4;           // neck cut: tilted cylinder
+const NECK={round:{r:8.6,p:2,o:2.4},v:{r:13.5,p:1.12,o:2.4},polo:{r:13.5,p:1.12,o:2.4},tank:{r:12.6,p:1.25,o:2.4,vest:1}};
+let VEST=0; // 1 while working on a sleeveless shape
+const BY=69.2,BZ=4.85,BL=14,BC=Math.cos(.44),BS=Math.sin(.44); // sleeveless back neckline: its own cut, leaning the other way so it dips behind
+const HX=27,HY=60,HA=8.6,HB=17; // armhole: ellipse seen from the front
+const hole=(ax,y)=>{const a=(ax-HX)/HA,b=(y-HY)/HB,k=Math.hypot(a,b),l=Math.hypot(a/HA,b/HB)||1e-6;return k*(k-1)/l};
+const smin=(a,b,k)=>{const h=Math.max(k-Math.abs(a-b),0)/k;return Math.min(a,b)-h*h*k/4};
+const smax=(a,b,k)=>-smin(-a,-b,k);
+function sdf(x,y,z){
+  const s=Math.tanh(x/6); x=Math.abs(x);
+  const hem=ss(30,0,y), up=ss(48,68,y), a=A+hem*.8+VEST*2.5*ss(48,60,y), b=B+hem*.9-up*1.4;
+  const k0=Math.hypot(x/a,z/b)||1e-6, k1=Math.hypot(x/a/a,z/b/b)||1e-6;
+  const body=k0*(k0-1)/k1, roof=(y-(71.5-.3*Math.sqrt(x*x+4)))/1.044;
+  const torso=smax(body,roof,VEST?6:9);
+  const rx=x-AX, ry=y-AY, al=rx*DX+ry*DY,t=clamp(al,0,SL+4),n=rx*NX+ry*NY,w=1-t*.004-(LONG?.0035*Math.max(0,t-18):0);
+  const e0=Math.hypot(n/SN/w,(al-t)/7,z/SZ/w)||1e-6,e1=Math.hypot(n/SN/SN,(al-t)/49,z/SZ/SZ)||1e-6,arm=e0*(e0-1)/e1;
+  // loose drape: a soft pull from the armpit and slow vertical folds that open toward the hem
+  const pit=Math.exp(-((x-22)**2)/110-((y-44)**2)/170);
+  const fold=Math.sin(x*.55+y*.8+s*.7)*.12*pit+Math.sin(x*.42+z*.22+y*.035+s*1.3)*.15*ss(46,0,y)*ss(27,17,x);
+  return(VEST?torso:smin(torso,arm,4))+fold;
+}
+const grad=(x,y,z,e=.05)=>{const g=[sdf(x+e,y,z)-sdf(x-e,y,z),sdf(x,y+e,z)-sdf(x,y-e,z),sdf(x,y,z+e)-sdf(x,y,z-e)],l=Math.hypot(...g)||1;return[g[0]/l,g[1]/l,g[2]/l,l/(2*e)]};
+const seamX=(y,z)=>{const m=ss(44,54,y),q=z/(B+1.6);return(A+1.5)*Math.sqrt(Math.max(0,1-q*q))*(1-m)+20.6*m};
+const arc=f=>{const q=t=>Math.hypot(A*Math.cos(t),B*Math.sin(t));return f/6*(q(0)+4*q(f/2)+q(f))};
+const sarc=f=>{const q=t=>Math.hypot(SZ*Math.cos(t),SN*Math.sin(t)),a=Math.abs(f),S1=g=>g/6*(q(0)+4*q(g/2)+q(g)),H=S1(Math.PI/2);return Math.sign(f)*(a>Math.PI/2?2*H-S1(Math.PI-a):S1(a))};
+function bodyX(x,y,z){const f1=Math.atan2(x/A,Math.abs(z)/B),f2=Math.asin(clamp(x/A,-1,1)),m=Math.max(ss(48,60,y),1-ss(.84,.97,Math.abs(x)/A));return arc(f1+(f2-f1)*m)}
+const wide=t=>LONG?1-t*.004-.0035*Math.max(0,t-18):1; // full sleeves narrow toward the wrist
+// 3D point -> which cloth panel and where on it
+function panelAt(x,y,z){
+  const ax=Math.abs(x);
+  if(!VEST&&ax>seamX(y,z)){const rx=ax-AX,ry=y-AY,t=rx*DX+ry*DY,n=rx*NX+ry*NY;return{p:x>0?'left':'right',x:sarc(Math.atan2((x>0?-z:z)/SZ,n/SN))*wide(t),y:SL-t}}
+  const s=bodyX(x,y,z);return z>0?{p:'front',x:s,y}:{p:'back',x:-s,y};
+}
+const nk=(x,s,c)=>s>0&&c.p!==2?((Math.abs(x)/NW)**c.p+(s/c.r)**c.p)**(1/c.p):Math.hypot(x/NW,s/(s>0?c.r:8.6));
+function cut(x,y,z,c){
+  if(y<0)return true;
+  if(c.vest?y>35&&hole(Math.abs(x),y)<0:(Math.abs(x)-AX)*DX+(y-AY)*DY>SL&&Math.abs(x)>seamX(y,z))return true;
+  const s=z*CT-(y-NCY)*ST-c.o, h=(y-NCY)*CT+z*ST;
+  if(c.vest&&s<=0)return y>60&&Math.hypot(x/NW,Math.max(0,(BZ-z)*BC+(BY-y)*BS)/BL)<1;
+  return h>-7&&nk(x,s,c)<1;
+}
+function shell(){ // surface nets
+  const st=1.1,ox=LONG?-59.4:-46.2,oy=-3.3,oz=-17,nx=LONG?109:85,ny=71,nz=32,F=new Float32Array(nx*ny*nz),id=(i,j,k)=>i+nx*(j+ny*k);
+  for(let k=0;k<nz;k++)for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)F[id(i,j,k)]=sdf(ox+i*st,oy+j*st,oz+k*st);
+  const V=new Int32Array(F.length).fill(-1),pos=[],nor=[],idx=[];
+  for(let k=0;k<nz-1;k++)for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){
+    let c=0,px=0,py=0,pz=0;
+    for(let a=0;a<8;a++)for(const b of[1,2,4]){ if(a&b)continue;const e=a|b;
+      const f=F[id(i+(a&1),j+(a>>1&1),k+(a>>2))],g=F[id(i+(e&1),j+(e>>1&1),k+(e>>2))];
+      if((f<0)===(g<0))continue;const t=f/(f-g);c++;
+      px+=(a&1)+(b===1?t:0);py+=(a>>1&1)+(b===2?t:0);pz+=(a>>2)+(b===4?t:0)}
+    if(!c)continue;
+    let x=ox+(i+px/c)*st,y=oy+(j+py/c)*st,z=oz+(k+pz/c)*st;
+    for(let n=0;n<3;n++){const g=grad(x,y,z),d=clamp(sdf(x,y,z)/Math.max(g[3],.3),-.6,.6);x-=g[0]*d;y-=g[1]*d;z-=g[2]*d}
+    V[id(i,j,k)]=pos.length/3;pos.push(x,y,z);const g=grad(x,y,z);nor.push(g[0],g[1],g[2]);
+  }
+  const quad=(a,b,c,d,f)=>{if(Math.min(a,b,c,d)<0)return;f?idx.push(a,b,c,a,c,d):idx.push(a,c,b,a,d,c)};
+  for(let k=1;k<nz-1;k++)for(let j=1;j<ny-1;j++)for(let i=1;i<nx-1;i++){
+    const s=F[id(i,j,k)]<0;
+    if(s!==F[id(i+1,j,k)]<0)quad(V[id(i,j-1,k-1)],V[id(i,j,k-1)],V[id(i,j,k)],V[id(i,j-1,k)],s);
+    if(s!==F[id(i,j+1,k)]<0)quad(V[id(i-1,j,k-1)],V[id(i-1,j,k)],V[id(i,j,k)],V[id(i,j,k-1)],s);
+    if(s!==F[id(i,j,k+1)]<0)quad(V[id(i-1,j-1,k)],V[id(i,j-1,k)],V[id(i,j,k)],V[id(i-1,j,k)],s);
+  }
+  return{pos,nor,idx};
+}
+function march(o,d,len){let a=0;for(let t=0;t<len;t+=.4){if(sdf(o[0]+d[0]*t,o[1]+d[1]*t,o[2]+d[2]*t)<0){let lo=a,hi=t;for(let i=0;i<14;i++){const m=(lo+hi)/2;sdf(o[0]+d[0]*m,o[1]+d[1]*m,o[2]+d[2]*m)<0?hi=m:lo=m}return[o[0]+d[0]*hi,o[1]+d[1]*hi,o[2]+d[2]*hi]}a=t}return null}
+function out(o,d,len){let a=0;for(let t=0;t<len;t+=.4){const f=v=>sdf(o[0]+d[0]*v,o[1]+d[1]*v,o[2]+d[2]*v);if(f(t)>0){let lo=a,hi=t;for(let i=0;i<14;i++){const m=(lo+hi)/2;f(m)>0?hi=m:lo=m}return[o[0]+d[0]*lo,o[1]+d[1]*lo,o[2]+d[2]*lo]}a=t}return null} // first surface met from inside
+const around=(n,f)=>Array.from({length:n},(_,i)=>f(i/n*2*Math.PI)).filter(Boolean);
+const hemLoop=()=>around(90,f=>{const c=Math.cos(f),s=Math.sin(f);return march([c*34,.1,s*34],[-c,0,-s],34)});
+const cuffLoop=g=>around(48,f=>{const c=Math.cos(f),s=Math.sin(f),x=AX+DX*(SL-.05),y=AY+DY*(SL-.05);const p=out([x,y,0],[NX*c,NY*c,s],14);return p&&[p[0]*g,p[1],p[2]]});
+const holeSide=sg=>{const P=[];for(let i=0;i<=160;i++){const t=-Math.PI/2-Math.PI*i/160,p=march([HX+HA*Math.cos(t),HY+HB*Math.sin(t),sg*30],[0,0,-sg],30);if(p)P.push(p)}return P}; // underarm to shoulder
+const holeLoop=g=>[...holeSide(1),...holeSide(-1).reverse()].filter((p,i,a)=>!i||Math.hypot(...p.map((v,j)=>v-a[i-1][j]))>.25).map(p=>[p[0]*g,p[1],p[2]]);
+const neckLoop=c=>around(120,f=>{const x=Math.cos(f),s=Math.sin(f);if(c.vest&&s<0){const u=-s*BL;return march([NW*x,BY-u*BS+BC*30,BZ-u*BC-BS*30],[0,-BC,BS],50)}const r=1/nk(x,s,c),X=x*r,S=s*r+c.o;return march([X,NCY-S*ST+CT*30,S*CT+ST*30],[0,-CT,-ST],50)});
+
+// polo collar: stands up from the neckline, folds over and lies on the cloth. Returns rows of points from the neckline to the outer edge
+const FOLD=[0,.5,1,1.25,1.6,2.1,2.7,3.3,3.9,4.3,4.5,4.5,4.68,4.68,4.85,5,5,5.3,5.6,5.6,5.8,6]; // repeated numbers are where the colour changes
+function polo(){
+  const c=NECK.polo,N=140,E=.27,rows=FOLD.map(()=>[]);
+  for(let i=0;i<=N;i++){
+    const f=Math.PI/2+E+(2*Math.PI-2*E)*i/N,x=Math.cos(f),q=Math.sin(f),k=1/nk(x,q,c),X=x*k,S=q*k+c.o;
+    let p=march([X,NCY-S*ST+CT*30,S*CT+ST*30],[0,-CT,-ST],50);if(!p)continue;
+    const e=.01,at=(a,b)=>nk(a,b-c.o,c),gx=at(X+e,S)-at(X-e,S),gs=at(X,S+e)-at(X,S-e),l=Math.hypot(gx,gs),end=Math.max(0,1-Math.min(i,N-i)/26),w=(4.7+1.5*end*end)/5;
+    let d=[gx/l,-gs/l*ST-end*.4,gs/l*CT],n=grad(...p),u=0;const st=2.5-1.5*end,B=p.slice();
+    FOLD.forEach((v,j)=>{
+      if(v<=1){rows[j].push([B[0]-gx/l*.25*v,B[1]+CT*st*v-.3*(1-v),B[2]+ST*st*v]);return}
+      const goal=(v-1)*w;while(u<goal-1e-6){const h=Math.min(.2,goal-u);n=grad(...p);const m=d[0]*n[0]+d[1]*n[1]+d[2]*n[2];d=d.map((t,a)=>t-m*n[a]);const L=Math.hypot(...d);d=d.map(t=>t/L);p=p.map((t,a)=>t+d[a]*h);const o=sdf(...p)/Math.max(grad(...p)[3],.3);n=grad(...p);p=p.map((t,a)=>t-n[a]*o);u+=h}
+      const t=(v-1)/5,b=ss(0,.45,t),H=.5+(st-.5)*(1-t)**1.7+.35*Math.sin(Math.PI*Math.min(1,t*3))*(1-t);rows[j].push(p.map((a,m)=>a+H*((1-b)*[0,CT,ST][m]+b*n[m])));
+    });
+  }
+  const strip=(a,b)=>{const g=new T.BufferGeometry(),pos=[],idx=[],n=rows[0].length;for(let j=a;j<=b;j++)for(const p of rows[j])pos.push(...p);for(let j=0;j<b-a;j++)for(let i=0;i<n-1;i++){const o=j*n+i;idx.push(o,o+1,o+n,o+1,o+n+1,o+n)}g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();return g};
+  return[strip(0,10),strip(11,12),strip(13,15),strip(16,18),strip(19,21)];
+}
+
+
+const DIM={front:[62,74],back:[62,74],left:[52,32],right:[52,32]},PANELS=Object.keys(DIM),S=36,cv={},tex={};
+for(const p of PANELS){const c=cv[p]=document.createElement('canvas');c.width=DIM[p][0]*S;c.height=DIM[p][1]*S}
+function fit(k){ // switch the working shape to this design: sleeveless, short or full sleeve
+  VEST=NECK[k.neck].vest||0;const l=+k.long&&!VEST?1:0;if(l===LONG)return;LONG=l;SL=l?58:23;
+  for(const p of['left','right']){DIM[p][1]=l?67:32;cv[p].height=DIM[p][1]*S;if(tex[p])tex[p].dispose()}}
+
+let drag=null;
+/* ---------- 3D ---------- */
+let R3,scene,cam,shirt,mat,tubes=[],yaw=-.35,pitch=.08,zoom=1,goal=null,spin=false,dirty=true;
+const G=n=>n.toFixed(5);
+const geos=[],mesh=()=>{const m=shell(),geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(m.pos,3));geo.setAttribute('normal',new T.Float32BufferAttribute(m.nor,3));geo.setIndex(m.idx);
+  if(VEST){const c=NECK.tank,L=[neckLoop(c),holeLoop(1),holeLoop(-1)],E=[]; // signed distance from every point to the nearest edge
+    for(let i=0;i<m.pos.length;i+=3){const x=m.pos[i],y=m.pos[i+1],z=m.pos[i+2];let q=1e9;if(y>35)for(const l of L)for(let j=0;j<l.length;j++){const a=l[j],b=l[(j+1)%l.length],u=b[0]-a[0],v=b[1]-a[1],w=b[2]-a[2],t=clamp(((x-a[0])*u+(y-a[1])*v+(z-a[2])*w)/(u*u+v*v+w*w||1),0,1);q=Math.min(q,Math.hypot(x-a[0]-u*t,y-a[1]-v*t,z-a[2]-w*t))}
+      E.push((cut(x,y,z,c)?-1:1)*Math.min(q,20))}
+    geo.setAttribute('edge',new T.Float32BufferAttribute(E,1))}
+  return geo};
+function init3(){
+  R3=new T.WebGLRenderer({canvas:$('gl'),antialias:true,alpha:true});R3.toneMapping=T.NoToneMapping;
+  scene=new T.Scene();cam=new T.PerspectiveCamera(24,1,10,900);
+  scene.add(new T.HemisphereLight(0xffffff,0xb9b4b0,1.75));
+  const L=(i,x,y,z)=>{const l=new T.DirectionalLight(0xffffff,i);l.position.set(x,y,z);cam.add(l);l.target.position.set(0,0,-200);cam.add(l.target)};L(1.75,-120,150,20);L(.5,170,20,-60);scene.add(cam);
+  for(const p of PANELS){const t=tex[p]=new T.CanvasTexture(cv[p]);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8}
+  const geo=geos[0]=mesh();
+  mat=new T.MeshStandardMaterial({roughness:.78,side:T.DoubleSide});
+  mat.U={tF:{value:tex.front},tB:{value:tex.back},tL:{value:tex.left},tR:{value:tex.right},base:{value:new T.Color},trim:{value:new T.Color},coll:{value:new T.Color},tape:{value:new T.Color},pat2:{value:new T.Color},poloOn:{value:0},vest:{value:0},sl:{value:23},lg:{value:0},cuffOn:{value:1},nk:{value:new T.Vector3}};
+  mat.onBeforeCompile=s=>{Object.assign(s.uniforms,mat.U);
+    s.vertexShader='varying vec3 vP;attribute float edge;varying float vE;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=position;vE=edge;');
+    s.fragmentShader=`varying vec3 vP;varying float vE;uniform sampler2D tF,tB,tL,tR;uniform vec3 base,trim,coll,tape,pat2,nk;uniform float cuffOn,poloOn,vest,sl,lg;
+float q(float t){return length(vec2(${G(A)}*cos(t),${G(B)}*sin(t)));}
+float q2(float t){return length(vec2(${G(SZ)}*cos(t),${G(SN)}*sin(t)));}
+float s1(float g){return g/6.*(q2(0.)+4.*q2(g*.5)+q2(g));}
+float sarc(float f){float a=abs(f);return sign(f)*(a>1.570796?2.*s1(1.570796)-s1(3.141593-a):s1(a));}
+float seamX(float y,float z){float m=smoothstep(44.,54.,y),q=z/${G(B+1.6)};return ${G(A+1.5)}*sqrt(max(0.,1.-q*q))*(1.-m)+20.6*m;}
+float hole(float x,float y){vec2 r=vec2(${G(HA)},${G(HB)}),p=vec2(x-${G(HX)},y-${G(HY)})/r;float k=length(p);return k*(k-1.)/max(length(p/r),1e-6);}\n`+s.fragmentShader.replace('#include <map_fragment>',`
+vec3 P=vP;float ax=abs(P.x),rx=ax-${G(AX)},ry=P.y-${G(AY)},tt=rx*${G(DX)}+ry*${G(DY)},nn=rx*${G(NX)}+ry*${G(NY)};
+bool slv=vest<.5&&ax>seamX(P.y,P.z);float hd=vest>.5&&P.y>35.?hole(ax,P.y):99.;
+float ns=P.z*${G(CT)}-(P.y-${G(NCY)})*${G(ST)}-nk.z,nh=(P.y-${G(NCY)})*${G(CT)}+P.z*${G(ST)};
+float nv=(ns>0.&&nk.y<1.9)?pow(pow(ax/${G(NW)},nk.y)+pow(ns/nk.x,nk.y),1./nk.y):length(vec2(ax/${G(NW)},ns/(ns>0.?nk.x:8.6)));
+if(P.y<0.||(slv&&tt>sl)||hd<0.)discard;
+if(vest>.5&&ns<=0.){if(P.y>60.&&length(vec2(ax/${G(NW)},max(0.,(${G(BZ)}-P.z)*${G(BC)}+(${G(BY)}-P.y)*${G(BS)})/${G(BL)}))<1.)discard;}else if(nh>-7.&&nv<1.)discard;
+float ed=vest>.5?vE:99.; // distance to the neck or armhole edge
+float f1=atan(P.x/${G(A)},abs(P.z)/${G(B)}),f2=asin(clamp(P.x/${G(A)},-1.,1.)),f=mix(f1,f2,max(smoothstep(48.,60.,P.y),1.-smoothstep(.84,.97,ax/${G(A)})));
+float bx=f/6.*(q(0.)+4.*q(f*.5)+q(f));
+vec4 cF=texture2D(tF,vec2(bx/62.+.5,P.y/74.)),cB=texture2D(tB,vec2(.5-bx/62.,P.y/74.));
+vec2 su=vec2(sarc(atan((P.x>0.?-P.z:P.z)/${G(SZ)},nn/${G(SN)}))*(lg>.5?1.-tt*.004-.0035*max(0.,tt-18.):1.)/52.+.5,(sl-tt)/(lg>.5?67.:32.));
+vec4 cL=texture2D(tL,su),cR=texture2D(tR,su);
+vec3 cc=slv?(P.x>0.?cL.rgb:cR.rgb):(P.z>0.?cF.rgb:cB.rgb);
+if(nh>-7.&&nv<1.+2./nk.x*(1.+.1*step(nk.y,1.9)))cc=(ns<0.&&P.z<-1.&&nh<-4.5)?cc:coll;
+if(poloOn>.5&&nh>-7.&&ns>0.&&!slv&&P.z>0.&&nv<1.21)cc=nv>1.085&&nv<1.125?trim:pat2;
+if(vest>.5){cc=(P.z>0.?cF.rgb:cB.rgb);if(ed<2.9)cc=ed<1.75?pat2:trim;}
+if(!slv&&P.z<-1.&&nh>-4.5&&nv>1.07&&nv<1.21)cc=tape;
+if(cuffOn>.5&&slv&&tt>(sl-2.7))cc=tt>(sl-1.)?coll:trim;
+float ln=min(min(vest>.5?abs(ed-2.9):abs(ax-seamX(P.y,P.z))+step(P.y,37.)*9.,abs(P.y-2.)),slv?min(abs(tt-(sl-2.7)),abs(tt-(sl-3.3))):9.);
+cc*=1.-.2*(1.-smoothstep(.06,.2,ln));
+if(!gl_FrontFacing)cc=(slv||P.z>0.||nh<-7.||nv>1.17)?base*.42:tape*.85;
+if(!gl_FrontFacing&&vest>.5)cc=ed<1.75?pat2*.7:base*.42;
+diffuseColor.rgb=cc;`)};
+  shirt=new T.Mesh(geo,mat);scene.add(shirt);
+  new ResizeObserver(()=>{dirty=true}).observe($('stage'));
+}
+const loopsFor={};
+function dress(k){ // colours and collar for one design
+  fit(k);mat.U.sl.value=SL;mat.U.lg.value=LONG;const lk=k.neck+LONG;
+  const c=NECK[k.neck];mat.U.base.value.set(k.c1);mat.U.trim.value.set(k.c3);mat.U.coll.value.set(k.col||k.c3);mat.U.tape.value.set(+k.noNeck?k.col||k.c1:k.c3);mat.U.cuffOn.value=k.pat==='panels'||k.pat==='shards'?0:1;mat.U.nk.value.set(c.r,c.p,c.o);mat.U.pat2.value.set(k.c2);const vs=VEST=c.vest||0;mat.U.vest.value=vs;const gi=vs?1:LONG*2;if(!geos[gi])geos[gi]=mesh();shirt.geometry=geos[gi];mat.U.poloOn.value=k.neck==='polo'&&k.pat!=='panels'&&k.pat!=='shards'?1:0;
+  if(!loopsFor[lk]){const g=(pts,r)=>new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)),true),220,r,8,true);loopsFor[lk]=[g(neckLoop(c),k.neck==='polo'?.14:vs?.26:.36),g(vs?holeLoop(1):cuffLoop(1),.24),g(vs?holeLoop(-1):cuffLoop(-1),.24),g(hemLoop(),.22),...(k.neck==='polo'?polo():[])]}
+  tubes.forEach(t=>{scene.remove(t);t.material.dispose()});
+  tubes=loopsFor[lk].map((g,i)=>{const t=new T.Mesh(g,new T.MeshStandardMaterial({side:i>3?T.DoubleSide:T.FrontSide,color:vs&&i<3?k.c2:i>3?(i===7||i===5&&k.pat==='panels'?k.c3:k.col||k.c3):i&&i<3&&k.pat==='panels'?k.c3:i<3?k.col||k.c3:k.pat==='fade'?k.c2:k.c1,roughness:.8}));scene.add(t);return t});
+}
+function look(y,p,z,asp,low=0){const d=(205+low*3)/z*Math.max(1,(LONG?1.27:.98)/asp);cam.aspect=asp;cam.position.set(Math.sin(y)*Math.cos(p)*d,35-low+Math.sin(p)*d,Math.cos(y)*Math.cos(p)*d);cam.lookAt(0,35-low,0);cam.updateProjectionMatrix()}
+function frame(){
+  requestAnimationFrame(frame);
+  if(spin&&!drag){yaw+=.008;dirty=true}
+  if(goal!==null){let d=(goal-yaw)%(2*Math.PI);if(d>Math.PI)d-=2*Math.PI;if(d<-Math.PI)d+=2*Math.PI;yaw+=d*(still?1:.16);pitch+=(.06-pitch)*.16;dirty=true;if(Math.abs(d)<.004)goal=null}
+  if(!dirty)return;dirty=false;const b=$('stage'),w=b.clientWidth,h=b.clientHeight;if(!w||!h)return;
+  R3.setPixelRatio(Math.min(devicePixelRatio||1,2));R3.setSize(w,h,false);look(yaw,pitch,zoom,w/h,5);R3.render(scene,cam);
+}
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- Files ---------- */
+const hosted=!!window.claude?.use;let dl=null,ready=hosted?window.claude.use('downloads').then(d=>dl=d).catch(()=>{}):Promise.resolve();
+let sayT;const say=t=>{$('note').textContent=t;clearTimeout(sayT);sayT=setTimeout(()=>$('note').textContent='',6000)};
+$('go').onclick=()=>$('team').scrollIntoView({behavior:still?'auto':'smooth'});
+let kit;const path=n=>`files/${kit.id}/${kit.id}-${n}.png`;
+function show(url,text){$('dt').textContent=text;$('big').src=url;$('big').alt=text;$('dlg').showModal()}
+async function keep(name,data,url){ // returns true when the file was handed over
+  if(!hosted){const u=url||URL.createObjectURL(data),a=el('a',{href:u,download:name});document.body.append(a);a.click();a.remove();if(!url)setTimeout(()=>URL.revokeObjectURL(u),6e4);say(`Downloading ${name}`);return true}
+  await Promise.race([ready,new Promise(r=>setTimeout(r,8000))]);
+  if(!dl){if(url&&!/zip$/.test(name)){show(url,`Right-click the picture, or press and hold on a phone, then choose Save image. Name it ${name}`)}else say('This view cannot save everything at once. Save the files below one at a time.');return false}
+  try{say(`Preparing ${name}`);await dl.save({filename:name,data:data||await(await fetch(url)).blob()});say(`Saved ${name}`);return true}
+  catch(e){say(`${name} was not saved. If you did not cancel it, tap its small picture and save that.`);return false}
+}
+const link=(url,text,cls)=>{const n=url.split('/').pop(),a=el('a',{href:url,className:cls||'',download:n});if(text)a.textContent=text;a.setAttribute('aria-label','Download '+n);a.onclick=ev=>{if(hosted){ev.preventDefault();keep(n,null,url)}else say(`Downloading ${n}`)};return a};
+const CT32=Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=n&1?0xedb88320^n>>>1:n>>>1;return n>>>0});
+function zip(fs){ // plain zip without compression, PNG files are already small
+  const parts=[],dir=[];let at=0,size=0;const enc=new TextEncoder;
+  for(const[n,b]of fs){let c=~0;for(let i=0;i<b.length;i++)c=CT32[(c^b[i])&255]^c>>>8;c=~c>>>0;const name=enc.encode(n);
+    const h=(sig,extra)=>{const d=new DataView(new ArrayBuffer(extra?46:30));let o=0;const w=(v,z)=>{z===4?d.setUint32(o,v,true):d.setUint16(o,v,true);o+=z};w(sig,4);if(extra)w(20,2);w(20,2);w(0x800,2);w(0,2);w(0,2);w(0x5d97,2);w(c,4);w(b.length,4);w(b.length,4);w(name.length,2);w(0,2);if(extra){w(0,2);w(0,2);w(0,2);w(0,4);w(at,4)}return new Uint8Array(d.buffer)};
+    dir.push(h(0x02014b50,1),name);size+=46+name.length;parts.push(h(0x04034b50),name,b);at+=30+name.length+b.length}
+  const e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,fs.length,true);e.setUint16(10,fs.length,true);e.setUint32(12,size,true);e.setUint32(16,at,true);
+  return new Blob([...parts,...dir,new Uint8Array(e.buffer)],{type:'application/zip'})}
+const logosOf=k=>[...new Set(k.items.map(e=>e.img).filter(Boolean))].map(i=>LOGO[i]);
+const names=k=>k.files.map(f=>f[0]);
+$('all').onclick=async()=>{const k=kit,b=$('all');
+  if(hosted){await Promise.race([ready,new Promise(r=>setTimeout(r,8000))]);if(!dl)return say('This view cannot save everything at once. Save the files below one at a time.')}
+  b.disabled=true;try{const urls=[...names(k).map(n=>[`${k.id}-${n}.png`,`files/${k.id}/${k.id}-${n}.png`]),...logosOf(k).map(l=>['logos/'+l[1],'files/logos/'+l[1]])],fs=[];
+    for(const[n,u]of urls){say(`Collecting file ${fs.length+1} of ${urls.length}`);const q=await fetch(u);if(!q.ok)throw Error(u);fs.push([`${k.id}/${n}`,new Uint8Array(await q.arrayBuffer())])}
+    await keep(k.id+'-print-files.zip',zip(fs))}catch(e){console.error(e);say('Could not collect the files. Download them one at a time below.')}b.disabled=false};
+/* ---------- Players: ready-made backs ---------- */
+function team(k){
+  const L=window.PLAYERS?.[k.id]||[];$('team').hidden=$('go').hidden=!L.length;if(!L.length)return;
+  $('players').replaceChildren(...L.map(({team:t,players})=>{
+    const n=`${k.id}${t?'-'+t:''}-players.docx`,doc=link(`files/${k.id}/${n}`,'Download player list','btn');
+    return el('section',{},el('div',{className:'bar'},el('h3',{textContent:t?t[0].toUpperCase()+t.slice(1).replaceAll('-',' '):k.name}),el('p',{textContent:`${players.length} ${players.length===1?'player':'players'}`}),doc),el('ul',{},...players.map(p=>{const in3=[el('b',{textContent:p.number}),el('span',{textContent:p.name})];if(p.size)in3.push(el('i',{textContent:p.size}));
+      if(!p.file){in3[1].append(el('small',{textContent:p.hold!=='yes'?p.hold:p.number?'Number to confirm':'Details to confirm'}));return el('li',{},el('div',{className:'pl wait'},...in3))}
+      const b=link(`files/${k.id}/players/${p.file}`,'','pl');b.append(...in3);b.setAttribute('aria-label',`Download the back for ${p.name}, number ${p.number}, size ${p.size}`);return el('li',{},b)})))}))}
+/* ---------- One jersey per page ---------- */
+const script=src=>new Promise((ok,no)=>{const s=el('script',{src});s.onload=ok;s.onerror=no;document.head.append(s)});
+const picture=src=>new Promise((ok,no)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src=src});
+let gl=false;
+async function open3(k){
+  if(!gl)return;if(!window.TEX?.[k.id])await script(`files/tex/${k.id}.js`);
+  const t=window.TEX[k.id],im=await Promise.all(Object.keys(t).map(async p=>[p,await picture(t[p])]));if(k!==kit)return;
+  fit(k);for(const[p,i]of im){cv[p].getContext('2d').drawImage(i,0,0,cv[p].width,cv[p].height);tex[p].needsUpdate=true}
+  dress(k);dirty=true;$('msg').hidden=true;$('msg').style.display='none'}
+function open(){
+  const k=KITS.find(q=>q.id===location.hash.slice(1))||KITS[0];if(k===kit)return;kit=k;say('');
+  document.title=k.name+', CS Aries jersey print files';$('name').textContent=k.name;$('stage').style.background=STAGE[k.id];
+  for(const a of $('tabs').children){a.hash==='#'+k.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}
+  {const t=$('tabs'),a=t.querySelector('[aria-current]');t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2}
+  $('list').replaceChildren(...names(k).map(n=>{const b=el('button',{className:'th'},el('img',{src:`files/thumb/${k.id}-${n}.webp`,alt:'',loading:'lazy'}));b.setAttribute('aria-label','View '+LABEL[n]);b.onclick=()=>show(path(n),`${k.name}: ${LABEL[n]}`);
+    return el('li',{},b,el('b',{textContent:LABEL[n]}),link(path(n),'Download','btn'))}));
+  team(k);
+  $('logos').replaceChildren(...logosOf(k).map(l=>{const a=link('files/logos/'+l[1]);a.append(el('img',{src:'files/logos/'+l[1],alt:'',loading:'lazy'}),l[0]);return a}));
+  open3(k).catch(e=>{console.error(e);$('msg').style.display='';$('msg').textContent='The 3D view did not load. The downloads still work.'})}
+$('tabs').replaceChildren(...KITS.map(k=>el('a',{href:'#'+k.id},el('img',{src:`files/thumb/${k.id}-picture-front.webp`,alt:''}),k.name)));
+$('dc').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+const c=$('gl'),setSpin=v=>{spin=v;$('spin').setAttribute('aria-pressed',v)};
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);goal=null;drag={x:e.clientX,y:e.clientY,yaw,pitch};c.style.cursor='grabbing'};
+c.onpointermove=e=>{if(!drag)return;yaw=drag.yaw-(e.clientX-drag.x)*.009;if(e.pointerType==='mouse')pitch=clamp(drag.pitch+(e.clientY-drag.y)*.006,-.6,1.1);dirty=true};
+c.onpointerup=c.onpointercancel=()=>{drag=null;c.style.cursor='grab'};
+$('views').onclick=e=>{const v=e.target.dataset.v;if(v!==undefined){goal=v*Math.PI/180;setSpin(false)}};$('spin').onclick=()=>{goal=null;setSpin(!spin)};
+addEventListener('hashchange',open);
+try{init3();gl=true}catch(e){console.error(e);$('msg').textContent='This browser cannot show the 3D view. The downloads still work.'}
+open();if(gl)frame();
+}
+</script></body></html>

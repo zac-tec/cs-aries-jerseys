@@ -248,7 +248,7 @@ function frame(){
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* ---------- Files ---------- */
 const hosted=!!window.claude?.use;let dl=null,ready=hosted?window.claude.use('downloads').then(d=>dl=d).catch(()=>{}):Promise.resolve();
-let sayT;const say=t=>{$('note').textContent=t;clearTimeout(sayT);sayT=setTimeout(()=>$('note').textContent='',6000)};
+let sayT;const say=(t,stay)=>{$('note').textContent=t;clearTimeout(sayT);if(!stay)sayT=setTimeout(()=>$('note').textContent='',6000)};
 $('go').onclick=()=>$('team').scrollIntoView({behavior:still?'auto':'smooth'});
 let kit;const path=n=>`files/${kit.id}/${kit.id}-${n}.png`;
 function show(url,text){$('dt').textContent=text;$('big').src=url;$('big').alt=text;$('dlg').showModal()}
@@ -272,8 +272,8 @@ const logosOf=k=>[...new Set(k.items.map(e=>e.img).filter(Boolean))].map(i=>LOGO
 const names=k=>k.files.map(f=>f[0]);
 $('all').onclick=async()=>{const k=kit,b=$('all');
   if(hosted){await Promise.race([ready,new Promise(r=>setTimeout(r,8000))]);if(!dl)return say('This view cannot save everything at once. Save the files below one at a time.')}
-  b.disabled=true;try{const urls=[...names(k).map(n=>[`${k.id}-${n}.png`,`files/${k.id}/${k.id}-${n}.png`]),...logosOf(k).map(l=>['logos/'+l[1],'files/logos/'+l[1]])],fs=[];
-    for(const[n,u]of urls){say(`Collecting file ${fs.length+1} of ${urls.length}`);const q=await fetch(u);if(!q.ok)throw Error(u);fs.push([`${k.id}/${n}`,new Uint8Array(await q.arrayBuffer())])}
+  b.disabled=true;try{const urls=[...names(k).map(n=>[`${k.id}-${n}.png`,`files/${k.id}/${k.id}-${n}.png`]),...logosOf(k).map(l=>['logos/'+l[1],'files/logos/'+l[1]])];let got=0;const wait=()=>say(`Collecting files, ${got} of ${urls.length} ready`,1);wait();
+    const fs=await Promise.all(urls.map(async([n,u])=>{const q=await fetch(u);if(!q.ok)throw Error(u);const d=new Uint8Array(await q.arrayBuffer());got++;wait();return[`${k.id}/${n}`,d]}));
     await keep(k.id+'-print-files.zip',zip(fs))}catch(e){console.error(e);say('Could not collect the files. Download them one at a time below.')}b.disabled=false};
 /* ---------- Players: ready-made backs ---------- */
 function team(k){

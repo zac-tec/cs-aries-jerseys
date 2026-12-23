@@ -203,9 +203,9 @@ window.PLAYERS={
     },
     {
      "name": "Abhinav",
-     "number": "",
-     "size": "",
-     "hold": "yes"
+     "number": "30",
+     "size": "M",
+     "file": "cricket-M-30-Abhinav-back.png"
     },
     {
      "name": "Arjun",

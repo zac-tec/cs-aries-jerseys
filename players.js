@@ -1,6 +1,83 @@
 window.PLAYERS={
  "basketball": [
   {
+   "team": "girls",
+   "players": [
+    {
+     "name": "Devika",
+     "number": "7",
+     "size": "M",
+     "file": "basketball-girls-M-7-Devika-back.png"
+    },
+    {
+     "name": "Navami",
+     "number": "77",
+     "size": "L",
+     "file": "basketball-girls-L-77-Navami-back.png"
+    },
+    {
+     "name": "Aryasree",
+     "number": "11",
+     "size": "M",
+     "file": "basketball-girls-M-11-Aryasree-back.png"
+    },
+    {
+     "name": "Fiza",
+     "number": "20",
+     "size": "L",
+     "file": "basketball-girls-L-20-Fiza-back.png"
+    },
+    {
+     "name": "Anjela",
+     "number": "21",
+     "size": "S",
+     "file": "basketball-girls-S-21-Anjela-back.png"
+    },
+    {
+     "name": "Farhana",
+     "number": "5",
+     "size": "M",
+     "file": "basketball-girls-M-5-Farhana-back.png"
+    },
+    {
+     "name": "Ann",
+     "number": "14",
+     "size": "S",
+     "file": "basketball-girls-S-14-Ann-back.png"
+    },
+    {
+     "name": "Devapriya",
+     "number": "40",
+     "size": "S",
+     "file": "basketball-girls-S-40-Devapriya-back.png"
+    },
+    {
+     "name": "Nandana",
+     "number": "17",
+     "size": "XL",
+     "file": "basketball-girls-XL-17-Nandana-back.png"
+    },
+    {
+     "name": "JB",
+     "number": "10",
+     "size": "L",
+     "file": "basketball-girls-L-10-JB-back.png"
+    },
+    {
+     "name": "tanya",
+     "number": "23",
+     "size": "L",
+     "file": "basketball-girls-L-23-tanya-back.png"
+    },
+    {
+     "name": "Devika",
+     "number": "16",
+     "size": "M",
+     "file": "basketball-girls-M-16-Devika-back.png"
+    }
+   ]
+  },
+  {
    "team": "men",
    "players": [
     {

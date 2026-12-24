@@ -467,6 +467,52 @@ window.PLAYERS={
      "file": "indoor-collar-chess-men-L-11-Sharun-back.png"
     }
    ]
+  },
+  {
+   "team": "table-tennis-boys",
+   "players": [
+    {
+     "name": "Alex",
+     "number": "8",
+     "size": "M",
+     "file": "indoor-collar-table-tennis-boys-M-8-Alex-back.png"
+    },
+    {
+     "name": "Faaz",
+     "number": "17",
+     "size": "XL",
+     "file": "indoor-collar-table-tennis-boys-XL-17-Faaz-back.png"
+    },
+    {
+     "name": "Zeeshan",
+     "number": "7",
+     "size": "L",
+     "file": "indoor-collar-table-tennis-boys-L-7-Zeeshan-back.png"
+    },
+    {
+     "name": "Alan",
+     "number": "11",
+     "size": "L",
+     "file": "indoor-collar-table-tennis-boys-L-11-Alan-back.png"
+    }
+   ]
+  },
+  {
+   "team": "table-tennis-girls",
+   "players": [
+    {
+     "name": "Tanya",
+     "number": "23",
+     "size": "M",
+     "file": "indoor-collar-table-tennis-girls-M-23-Tanya-back.png"
+    },
+    {
+     "name": "Vincent",
+     "number": "28",
+     "size": "S",
+     "file": "indoor-collar-table-tennis-girls-S-28-Vincent-back.png"
+    }
+   ]
   }
  ],
  "indoor-no-collar": [
@@ -537,52 +583,6 @@ window.PLAYERS={
      "number": "10",
      "size": "M",
      "file": "indoor-no-collar-badminton-girls-M-10-Fathima-Hadiya-back.png"
-    }
-   ]
-  },
-  {
-   "team": "table-tennis-boys",
-   "players": [
-    {
-     "name": "Alex",
-     "number": "8",
-     "size": "M",
-     "file": "indoor-no-collar-table-tennis-boys-M-8-Alex-back.png"
-    },
-    {
-     "name": "Faaz",
-     "number": "17",
-     "size": "XL",
-     "file": "indoor-no-collar-table-tennis-boys-XL-17-Faaz-back.png"
-    },
-    {
-     "name": "Zeeshan",
-     "number": "7",
-     "size": "L",
-     "file": "indoor-no-collar-table-tennis-boys-L-7-Zeeshan-back.png"
-    },
-    {
-     "name": "Alan",
-     "number": "11",
-     "size": "L",
-     "file": "indoor-no-collar-table-tennis-boys-L-11-Alan-back.png"
-    }
-   ]
-  },
-  {
-   "team": "table-tennis-girls",
-   "players": [
-    {
-     "name": "Tanya",
-     "number": "23",
-     "size": "M",
-     "file": "indoor-no-collar-table-tennis-girls-M-23-Tanya-back.png"
-    },
-    {
-     "name": "Vincent",
-     "number": "28",
-     "size": "S",
-     "file": "indoor-no-collar-table-tennis-girls-S-28-Vincent-back.png"
     }
    ]
   }

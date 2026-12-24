@@ -417,6 +417,17 @@ window.PLAYERS={
    ]
   },
   {
+   "team": "badminton-girls",
+   "players": [
+    {
+     "name": "Devika",
+     "number": "16",
+     "size": "M",
+     "file": "indoor-collar-badminton-girls-M-16-Devika-back.png"
+    }
+   ]
+  },
+  {
    "team": "chess-girls",
    "players": [
     {
@@ -554,12 +565,6 @@ window.PLAYERS={
   {
    "team": "badminton-girls",
    "players": [
-    {
-     "name": "Devika",
-     "number": "16",
-     "size": "M",
-     "file": "indoor-no-collar-badminton-girls-M-16-Devika-back.png"
-    },
     {
      "name": "Kavya",
      "number": "9",

@@ -518,6 +518,35 @@ window.PLAYERS={
    ]
   },
   {
+   "team": "table-tennis-boys",
+   "players": [
+    {
+     "name": "Alex",
+     "number": "8",
+     "size": "M",
+     "file": "indoor-no-collar-table-tennis-boys-M-8-Alex-back.png"
+    },
+    {
+     "name": "Faaz",
+     "number": "17",
+     "size": "XL",
+     "file": "indoor-no-collar-table-tennis-boys-XL-17-Faaz-back.png"
+    },
+    {
+     "name": "Zeeshan",
+     "number": "7",
+     "size": "L",
+     "file": "indoor-no-collar-table-tennis-boys-L-7-Zeeshan-back.png"
+    },
+    {
+     "name": "Alan",
+     "number": "11",
+     "size": "L",
+     "file": "indoor-no-collar-table-tennis-boys-L-11-Alan-back.png"
+    }
+   ]
+  },
+  {
    "team": "table-tennis-girls",
    "players": [
     {

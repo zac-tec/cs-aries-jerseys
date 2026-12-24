@@ -66,8 +66,8 @@ window.PLAYERS={
     {
      "name": "tanya",
      "number": "23",
-     "size": "L",
-     "file": "basketball-girls-L-23-tanya-back.png"
+     "size": "M",
+     "file": "basketball-girls-M-23-tanya-back.png"
     },
     {
      "name": "Devika",

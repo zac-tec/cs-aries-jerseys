@@ -556,12 +556,6 @@ window.PLAYERS={
      "file": "indoor-no-collar-table-tennis-girls-M-23-Tanya-back.png"
     },
     {
-     "name": "Devika",
-     "number": "16",
-     "size": "M",
-     "file": "indoor-no-collar-table-tennis-girls-M-16-Devika-back.png"
-    },
-    {
      "name": "Vincent",
      "number": "28",
      "size": "S",

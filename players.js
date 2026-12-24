@@ -417,6 +417,29 @@ window.PLAYERS={
    ]
   },
   {
+   "team": "chess-girls",
+   "players": [
+    {
+     "name": "Afsheen",
+     "number": "8",
+     "size": "M",
+     "file": "indoor-collar-chess-girls-M-8-Afsheen-back.png"
+    },
+    {
+     "name": "Irene",
+     "number": "15",
+     "size": "S",
+     "file": "indoor-collar-chess-girls-S-15-Irene-back.png"
+    },
+    {
+     "name": "Nimisha",
+     "number": "23",
+     "size": "M",
+     "file": "indoor-collar-chess-girls-M-23-Nimisha-back.png"
+    }
+   ]
+  },
+  {
    "team": "chess-men",
    "players": [
     {

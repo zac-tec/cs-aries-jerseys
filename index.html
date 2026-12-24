@@ -48,14 +48,18 @@ dialog{border:0;border-radius:12px;padding:16px;width:min(1000px,96vw);max-heigh
 #dh{display:flex;gap:10px;align-items:center;margin-bottom:12px}#dh p{flex:1;font-weight:600}
 #big{display:block;max-width:100%;max-height:78vh;margin:auto;-webkit-touch-callout:default}
 html{-webkit-text-size-adjust:100%}a,button{-webkit-tap-highlight-color:#0002;touch-action:manipulation}
-@media(max-width:860px){#team{padding:24px 16px}#list li{grid-template-columns:52px minmax(0,1fr) auto;gap:12px}#list button.th{width:52px;height:52px}#top{display:block}#stage{height:58vh;height:58svh;min-height:340px;max-height:620px}#files{padding:20px 16px}#more{padding:24px 16px 40px}#tabs a{flex-basis:98px;font-size:14px}#tabs img{width:68px;height:64px}#views button{padding:8px 10px;font-size:14px}#stage h1{left:16px;top:14px}}
+#sum{border-top:1px solid var(--line);padding:32px 24px;max-width:1288px;margin:auto;display:grid;gap:18px}#sum .bar{margin:0}#sum h2{margin-right:auto}
+#types{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}#types div{border:1px solid var(--line);border-radius:8px;padding:12px 14px;line-height:1.25}#types b{display:block;font:700 40px/1.1 "Barlow Condensed",sans-serif}
+#sum table{border-collapse:collapse;width:100%;table-layout:fixed;font-variant-numeric:tabular-nums}#sum th,#sum td{padding:9px 0;text-align:center;border-bottom:1px solid var(--line)}#sum tr>:first-child{text-align:left;width:32%;font-weight:500;padding-right:6px}#sum thead th,#sum tr>:last-child,#sum .st *{font-weight:700!important}#sum .st{background:var(--x1)}#sum tbody th[colspan]{padding-top:26px;font:700 22px/1.1 "Barlow Condensed",sans-serif;width:auto}#sum .no{color:var(--soft)}#sum tfoot *{background:var(--act);color:var(--actink);font-weight:700!important}#sum .st th,#sum tfoot th{padding-left:8px!important}
+@media(max-width:860px){#sum{padding:24px 16px}#types{grid-template-columns:repeat(2,1fr)}#types div:first-child{grid-column:1/-1}#sum table{font-size:14px}#sum thead th{font-size:12px}#sum tr>:first-child{width:31%}#team{padding:24px 16px}#list li{grid-template-columns:52px minmax(0,1fr) auto;gap:12px}#list button.th{width:52px;height:52px}#top{display:block}#stage{height:58vh;height:58svh;min-height:340px;max-height:620px}#files{padding:20px 16px}#more{padding:24px 16px 40px}#tabs a{flex-basis:98px;font-size:14px}#tabs img{width:68px;height:64px}#views button{padding:8px 10px;font-size:14px}#stage h1{left:16px;top:14px}}
 </style></head><body>
 <nav id="tabs" aria-label="Jerseys"></nav>
 <main><div id="top">
 <section id="stage"><canvas id="gl" aria-label="3D jersey, drag sideways to turn it"></canvas><div id="msg">Loading the 3D jersey</div><h1 id="name"></h1>
 <div id="views"><button data-v="0">Front</button><button data-v="180">Back</button><button data-v="68">Left</button><button data-v="-68">Right</button><button id="spin" aria-pressed="false">Spin</button></div></section>
-<section id="files"><h2>Download print files</h2><button id="all" class="main">Download everything for this jersey</button><button id="go" hidden>Go to players</button><ul id="list"></ul></section></div>
+<section id="files"><h2>Download print files</h2><button id="all" class="main">Download everything for this jersey</button><button id="go" hidden>Go to players</button><button id="gosum">Jersey count for all events</button><ul id="list"></ul></section></div>
 <section id="team" hidden><h2>Players</h2><p>Click a name to download that player’s printed back.</p><div id="players"></div></section>
+<section id="sum"><div class="bar"><h2>Jersey count for all events</h2></div><div id="types"></div><table></table></section>
 <section id="more"><h2>Logos</h2><div id="logos"></div></section></main>
 <p id="note" role="status"></p>
 <dialog id="dlg"><div id="dh"><p id="dt"></p><button id="dc">Close</button></div><img id="big" alt=""></dialog>
@@ -283,6 +287,16 @@ function team(k){
     return el('section',{},el('div',{className:'bar'},el('h3',{textContent:t?t[0].toUpperCase()+t.slice(1).replaceAll('-',' '):k.name}),el('p',{textContent:`${players.length} ${players.length===1?'player':'players'}`}),doc),el('ul',{},...players.map(p=>{const in3=[el('b',{textContent:p.number}),el('span',{textContent:p.name})];if(p.size)in3.push(el('i',{textContent:p.size}));
       if(!p.file){in3[1].append(el('small',{textContent:p.hold!=='yes'?p.hold:p.number?'Number to confirm':'Details to confirm'}));return el('li',{},el('div',{className:'pl wait'},...in3))}
       const b=link(`files/${k.id}/players/${p.file}`,'','pl');b.append(...in3);b.setAttribute('aria-label',`Download the back for ${p.name}, number ${p.number}, size ${p.size}`);return el('li',{},b)})))}))}
+/* ---------- Count of every jersey, worked out from the player lists ---------- */
+{const S=['S','M','L','XL','XXL','XXXL'],T4=[['With collar',k=>!k.long&&k.neck==='polo'],['No collar',k=>!k.long&&k.neck==='round'],['Sleeveless',k=>k.neck==='tank'],['Full sleeve',k=>k.long]];
+  const cap=t=>t.replaceAll('-',' ').replace(/\b[a-z]/g,c=>c.toUpperCase()),count=ps=>S.map(z=>ps.filter(p=>p.size===z).length);
+  const row=(n,ps,c)=>el('tr',{className:c||''},el('th',{scope:'row',textContent:n}),...[...count(ps),ps.length].map(v=>el('td',{textContent:v||'–',className:v?'':'no'})));
+  const all=[],body=el('tbody'),box=(n,t)=>el('div',{},el('b',{textContent:n}),t),boxes=[];
+  for(const[t,is]of T4){const g=KITS.filter(is).flatMap(k=>(window.PLAYERS?.[k.id]||[]).map(q=>[k.id==='football-goalie'?'Football Goalies':k.id.startsWith('indoor')?cap(q.team):cap(k.name+' '+q.team).trim(),q.players])).sort((a,b)=>a[0]<b[0]?-1:1),ps=g.flatMap(q=>q[1]);
+    if(!ps.length)continue;all.push(...ps);boxes.push(box(ps.length,t));body.append(el('tr',{},el('th',{colSpan:8,scope:'rowgroup',textContent:t})),...g.map(q=>row(...q)));if(g.length>1)body.append(row('Total',ps,'st'))}
+  $('types').replaceChildren(box(all.length,'All jerseys'),...boxes);
+  $('sum').querySelector('table').replaceChildren(el('thead',{},el('tr',{},...['Event',...S,'Total'].map(t=>el('th',{scope:'col',textContent:t})))),body,el('tfoot',{},row('All jerseys',all)));
+  $('sum').querySelector('.bar').append(link('files/jersey-summary.png','Download summary card','btn'));$('gosum').onclick=()=>$('sum').scrollIntoView({behavior:still?'auto':'smooth'})}
 /* ---------- One jersey per page ---------- */
 const script=src=>new Promise((ok,no)=>{const s=el('script',{src});s.onload=ok;s.onerror=no;document.head.append(s)});
 const picture=src=>new Promise((ok,no)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src=src});

@@ -694,8 +694,8 @@ window.PLAYERS={
     {
      "name": "Tanya",
      "number": "23",
-     "size": "L",
-     "file": "volleyball-women-L-23-Tanya-back.png"
+     "size": "M",
+     "file": "volleyball-women-M-23-Tanya-back.png"
     }
    ]
   }

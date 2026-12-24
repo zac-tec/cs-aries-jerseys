@@ -516,6 +516,29 @@ window.PLAYERS={
      "file": "indoor-no-collar-badminton-girls-M-10-Fathima-Hadiya-back.png"
     }
    ]
+  },
+  {
+   "team": "table-tennis-girls",
+   "players": [
+    {
+     "name": "Tanya",
+     "number": "23",
+     "size": "M",
+     "file": "indoor-no-collar-table-tennis-girls-M-23-Tanya-back.png"
+    },
+    {
+     "name": "Devika",
+     "number": "16",
+     "size": "M",
+     "file": "indoor-no-collar-table-tennis-girls-M-16-Devika-back.png"
+    },
+    {
+     "name": "Vincent",
+     "number": "28",
+     "size": "S",
+     "file": "indoor-no-collar-table-tennis-girls-S-28-Vincent-back.png"
+    }
+   ]
   }
  ],
  "volleyball": [

@@ -684,6 +684,18 @@ window.PLAYERS={
      "number": "16",
      "size": "M",
      "file": "volleyball-women-M-16-Devika-back.png"
+    },
+    {
+     "name": "JB",
+     "number": "10",
+     "size": "L",
+     "file": "volleyball-women-L-10-JB-back.png"
+    },
+    {
+     "name": "Tanya",
+     "number": "23",
+     "size": "L",
+     "file": "volleyball-women-L-23-Tanya-back.png"
     }
    ]
   }
